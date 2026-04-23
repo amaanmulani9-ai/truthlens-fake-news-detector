@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+:root {
+  --page: #f5ecde;
+  --page-strong: #fff9ef;
+  --ink: #172c44;
+  --muted: #5a6a7c;
+  --line: rgba(23, 44, 68, 0.1);
+  --accent-strong: #b14d26;
+  --display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --body: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --serif: 'Instrument Serif', 'Times New Roman', serif;
+  font-family: var(--body);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, rgba(255, 212, 168, 0.72), transparent 38%),
+    linear-gradient(180deg, #fff6ea 0%, #f5ecde 60%, #efe3d2 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body,
+button,
+textarea,
+select {
+  font-family: var(--body);
+}
+
+button,
+textarea,
+select {
+  color: inherit;
+}
+
+button {
+  border: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
